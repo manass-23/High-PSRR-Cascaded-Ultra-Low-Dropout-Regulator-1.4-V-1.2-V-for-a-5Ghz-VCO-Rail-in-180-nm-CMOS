@@ -1,0 +1,94 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\kamil\Documents\SEM_1\ACMOS\VERY GOOD PROJECT\HPSRR_LDO1_OPENLOOP.net
+Start Time: Wed Dec  9 16:21:57 2026
+Options:logopinfo
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration succeeded in finding operating point.
+Semiconductor Device Operating Points:
+                        --- BSIM3 MOSFETS ---
+Name:         M1          M2          M3          M6          M8
+Model:     nmos292p    nmos292p    nmos292p    nmos292p    nmos292p
+Id:        5.01e-05    5.01e-05    1.00e-04    1.00e-04    1.60e-05
+Vgs:       6.03e-01    6.03e-01    6.77e-01    6.77e-01    6.77e-01
+Vds:       1.45e-01    1.46e-01    6.97e-01    6.77e-01    1.30e+00
+Vbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Vth:       4.76e-01    4.76e-01    4.37e-01    4.37e-01    4.31e-01
+Vdsat:     1.06e-01    1.06e-01    1.77e-01    1.77e-01    1.81e-01
+Gm:        6.58e-04    6.59e-04    8.07e-04    8.06e-04    1.25e-04
+Gds:       7.27e-05    7.16e-05    7.15e-06    7.33e-06    8.10e-07
+Gmb        1.74e-04    1.74e-04    2.21e-04    2.21e-04    3.43e-05
+Cbd:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cgsov:     7.14e-15    7.14e-15    8.58e-15    8.58e-15    1.28e-15
+Cgdov:     7.14e-15    7.14e-15    8.58e-15    8.58e-15    1.28e-15
+Cgbov:     3.26e-19    3.26e-19    6.86e-19    6.86e-19    6.86e-19
+dQgdVgb:   3.36e-14    3.36e-14    6.54e-14    6.54e-14    9.79e-15
+dQgdVdb:  -7.42e-15   -7.41e-15   -8.47e-15   -8.47e-15   -1.26e-15
+dQgdVsb:  -2.47e-14   -2.47e-14   -5.41e-14   -5.41e-14   -8.11e-15
+dQddVgb:  -1.49e-14   -1.49e-14   -2.78e-14   -2.78e-14   -4.16e-15
+dQddVdb:   7.47e-15    7.46e-15    8.52e-15    8.53e-15    1.27e-15
+dQddVsb:   9.65e-15    9.65e-15    2.53e-14    2.53e-14    3.78e-15
+dQbdVgb:  -3.84e-15   -3.84e-15   -9.81e-15   -9.80e-15   -1.47e-15
+dQbdVdb:  -3.81e-16   -3.74e-16   -1.48e-18   -3.10e-18    1.91e-18
+dQbdVsb:  -1.73e-15   -1.73e-15   -4.96e-15   -4.96e-15   -7.32e-16
+
+Name:         M4          M5          M7
+Model:     pmos292p    pmos292p    pmos292p
+Id:       -5.01e-05   -5.01e-05   -2.42e-03
+Vgs:      -5.57e-01   -5.57e-01   -5.58e-01
+Vds:      -5.57e-01   -5.58e-01   -9.88e-02
+Vbs:       0.00e+00    0.00e+00    0.00e+00
+Vth:      -4.43e-01   -4.43e-01   -4.85e-01
+Vdsat:    -1.14e-01   -1.14e-01   -9.11e-02
+Gm:        7.16e-04    7.16e-04    3.86e-02
+Gds:       6.79e-06    6.79e-06    7.09e-03
+Gmb        2.17e-04    2.17e-04    1.15e-02
+Cbd:       0.00e+00    0.00e+00    0.00e+00
+Cbs:       0.00e+00    0.00e+00    0.00e+00
+Cgsov:     2.58e-14    2.58e-14    1.09e-12
+Cgdov:     2.58e-14    2.58e-14    1.09e-12
+Cgbov:     3.01e-19    3.01e-19    1.21e-19
+dQgdVgb:   1.20e-13    1.20e-13    3.32e-12
+dQgdVdb:  -2.58e-14   -2.58e-14   -1.12e-12
+dQgdVsb:  -8.92e-14   -8.92e-14   -2.11e-12
+dQddVgb:  -5.24e-14   -5.24e-14   -1.53e-12
+dQddVdb:   2.58e-14    2.58e-14    1.12e-12
+dQddVsb:   3.50e-14    3.50e-14    5.46e-13
+dQbdVgb:  -1.48e-14   -1.48e-14   -2.60e-13
+dQbdVdb:  -1.16e-17   -1.16e-17   -2.96e-14
+dQbdVsb:  -6.56e-15   -6.56e-15   -7.44e-14
+
+
+Total elapsed time: 0.164 seconds.
+
+Files loaded:
+C:\Users\kamil\Documents\SEM_1\ACMOS\VERY GOOD PROJECT\HPSRR_LDO1_OPENLOOP.net
+C:\Users\kamil\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\kamil\Documents\SEM_1\ACMOS\VERY GOOD PROJECT\models_292p.txt
+
+vout_100hz: V(vout) =(0.588952838662dB,-0.0173680959328°) at 100
+vout_10khz: V(vout) =(0.535539814665dB,-1.65525211254°) at 10000
+vout_100khz: V(vout) =(-0.29956978122dB,-3.85654631862°) at 100000
+vout_1mhz: V(vout) =(-0.688337395311dB,-13.3158788486°) at 1000000
+vout_10mhz: V(vout) =(-8.49516113997dB,-66.5158735045°) at 10000000
+vout_100mhz: V(vout) =(-27.7563989836dB,-86.0876295639°) at 100000000
+vout_1ghz: V(vout) =(-47.4749753871dB,-75.842656521°) at 1000000000
+worstgain: MAX(mag(V(vout)))=(0.588952838662dB,0°) FROM 100 TO 10000000000

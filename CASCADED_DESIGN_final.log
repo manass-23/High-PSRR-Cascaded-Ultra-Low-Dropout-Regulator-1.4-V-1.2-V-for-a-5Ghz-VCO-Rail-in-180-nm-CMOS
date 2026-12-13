@@ -1,0 +1,116 @@
+LTspice 26.0.2 for Windows
+Circuit: C:\Users\kamil\Documents\SEM_1\ACMOS\VERY GOOD PROJECT\CASCADED_DESIGN_final.net
+Start Time: Wed Dec  9 16:11:11 2026
+Options:logopinfo
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 12
+tnom = 27
+temp = 27
+method = trap
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Direct Newton iteration succeeded in finding operating point.
+Semiconductor Device Operating Points:
+                        --- BSIM3 MOSFETS ---
+Name:         M1          M2          M3          M6          M9
+Model:     nmos292p    nmos292p    nmos292p    nmos292p    nmos292p
+Id:        5.01e-05    5.01e-05    1.00e-04    1.00e-04    4.97e-05
+Vgs:       6.03e-01    6.03e-01    6.77e-01    6.77e-01    5.88e-01
+Vds:       1.47e-01    1.46e-01    6.97e-01    6.77e-01    1.38e-01
+Vbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Vth:       4.76e-01    4.76e-01    4.37e-01    4.37e-01    4.56e-01
+Vdsat:     1.06e-01    1.06e-01    1.77e-01    1.77e-01    1.10e-01
+Gm:        6.60e-04    6.59e-04    8.07e-04    8.06e-04    6.45e-04
+Gds:       6.99e-05    7.20e-05    7.15e-06    7.33e-06    7.25e-05
+Gmb        1.74e-04    1.74e-04    2.21e-04    2.21e-04    1.78e-04
+Cbd:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cgsov:     7.14e-15    7.14e-15    8.58e-15    8.58e-15    1.07e-14
+Cgdov:     7.14e-15    7.14e-15    8.58e-15    8.58e-15    1.07e-14
+Cgbov:     3.26e-19    3.26e-19    6.86e-19    6.86e-19    5.06e-19
+dQgdVgb:   3.36e-14    3.36e-14    6.54e-14    6.54e-14    6.64e-14
+dQgdVdb:  -7.40e-15   -7.41e-15   -8.47e-15   -8.47e-15   -1.17e-14
+dQgdVsb:  -2.47e-14   -2.47e-14   -5.41e-14   -5.41e-14   -5.18e-14
+dQddVgb:  -1.49e-14   -1.49e-14   -2.78e-14   -2.78e-14   -2.90e-14
+dQddVdb:   7.45e-15    7.47e-15    8.52e-15    8.53e-15    1.18e-14
+dQddVsb:   9.65e-15    9.65e-15    2.53e-14    2.53e-14    2.28e-14
+dQbdVgb:  -3.85e-15   -3.84e-15   -9.81e-15   -9.80e-15   -8.42e-15
+dQbdVdb:  -3.62e-16   -3.76e-16   -1.46e-18   -3.10e-18   -1.13e-15
+dQbdVsb:  -1.73e-15   -1.73e-15   -4.96e-15   -4.96e-15   -4.50e-15
+
+Name:        M10         M11          M8         M15          M4
+Model:     nmos292p    nmos292p    nmos292p    nmos292p    pmos292p
+Id:        4.98e-05    9.95e-05    1.60e-05    1.59e-05   -5.01e-05
+Vgs:       5.88e-01    6.77e-01    6.77e-01    6.77e-01   -5.57e-01
+Vds:       1.31e-01    6.12e-01    1.30e+00    1.20e+00   -5.57e-01
+Vbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Vth:       4.56e-01    4.37e-01    4.31e-01    4.31e-01   -4.43e-01
+Vdsat:     1.11e-01    1.77e-01    1.81e-01    1.81e-01   -1.14e-01
+Gm:        6.37e-04    8.03e-04    1.25e-04    1.25e-04    7.16e-04
+Gds:       8.44e-05    8.07e-06    8.10e-07    8.28e-07    6.79e-06
+Gmb        1.76e-04    2.20e-04    3.43e-05    3.42e-05    2.17e-04
+Cbd:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cgsov:     1.07e-14    8.58e-15    1.28e-15    1.28e-15    2.58e-14
+Cgdov:     1.07e-14    8.58e-15    1.28e-15    1.28e-15    2.58e-14
+Cgbov:     5.06e-19    6.86e-19    6.86e-19    6.86e-19    3.01e-19
+dQgdVgb:   6.65e-14    6.55e-14    9.79e-15    9.79e-15    1.20e-13
+dQgdVdb:  -1.19e-14   -8.48e-15   -1.26e-15   -1.26e-15   -2.58e-14
+dQgdVsb:  -5.18e-14   -5.41e-14   -8.11e-15   -8.11e-15   -8.92e-14
+dQddVgb:  -2.91e-14   -2.78e-14   -4.16e-15   -4.16e-15   -5.24e-14
+dQddVdb:   1.20e-14    8.53e-15    1.27e-15    1.27e-15    2.58e-14
+dQddVsb:   2.28e-14    2.53e-14    3.78e-15    3.78e-15    3.50e-14
+dQbdVgb:  -8.29e-15   -9.80e-15   -1.47e-15   -1.47e-15   -1.48e-14
+dQbdVdb:  -1.32e-15   -1.03e-17    1.91e-18    1.81e-18   -1.16e-17
+dQbdVsb:  -4.48e-15   -4.96e-15   -7.32e-16   -7.32e-16   -6.56e-15
+
+Name:         M5          M7         M12         M13         M14
+Model:     pmos292p    pmos292p    pmos292p    pmos292p    pmos292p
+Id:       -5.01e-05   -2.33e-03   -4.98e-05   -4.97e-05   -2.22e-03
+Vgs:      -5.57e-01   -5.55e-01   -5.57e-01   -5.57e-01   -5.50e-01
+Vds:      -5.55e-01   -9.98e-02   -5.57e-01   -5.50e-01   -9.93e-02
+Vbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Vth:      -4.43e-01   -4.85e-01   -4.43e-01   -4.43e-01   -4.85e-01
+Vdsat:    -1.14e-01   -8.97e-02   -1.13e-01   -1.13e-01   -8.70e-02
+Gm:        7.16e-04    3.77e-02    7.13e-04    7.12e-04    3.68e-02
+Gds:       6.80e-06    6.51e-03    6.76e-06    6.80e-06    5.98e-03
+Gmb        2.17e-04    1.13e-02    2.16e-04    2.16e-04    1.10e-02
+Cbd:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cbs:       0.00e+00    0.00e+00    0.00e+00    0.00e+00    0.00e+00
+Cgsov:     2.58e-14    1.09e-12    2.58e-14    2.58e-14    1.13e-12
+Cgdov:     2.58e-14    1.09e-12    2.58e-14    2.58e-14    1.13e-12
+Cgbov:     3.01e-19    1.21e-19    3.01e-19    3.01e-19    1.21e-19
+dQgdVgb:   1.20e-13    3.31e-12    1.20e-13    1.20e-13    3.42e-12
+dQgdVdb:  -2.58e-14   -1.12e-12   -2.58e-14   -2.58e-14   -1.15e-12
+dQgdVsb:  -8.92e-14   -2.10e-12   -8.92e-14   -8.92e-14   -2.16e-12
+dQddVgb:  -5.24e-14   -1.53e-12   -5.24e-14   -5.24e-14   -1.57e-12
+dQddVdb:   2.58e-14    1.12e-12    2.58e-14    2.58e-14    1.16e-12
+dQddVsb:   3.50e-14    5.42e-13    3.50e-14    3.50e-14    5.51e-13
+dQbdVgb:  -1.48e-14   -2.62e-13   -1.48e-14   -1.48e-14   -2.74e-13
+dQbdVdb:  -1.18e-17   -2.76e-14   -1.16e-17   -1.22e-17   -2.64e-14
+dQbdVsb:  -6.56e-15   -7.42e-14   -6.56e-15   -6.56e-15   -7.59e-14
+
+
+Total elapsed time: 0.172 seconds.
+
+Files loaded:
+C:\Users\kamil\Documents\SEM_1\ACMOS\VERY GOOD PROJECT\CASCADED_DESIGN_final.net
+C:\Users\kamil\AppData\Local\LTspice\lib\cmp\standard.mos
+C:\Users\kamil\Documents\SEM_1\ACMOS\Project\CascadedLDO\models_292p.txt
+
